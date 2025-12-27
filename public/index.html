@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mock Data Forge</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Mock Data Forge</p>
+        <h1>Forge realistic JSON data in seconds.</h1>
+        <p class="subtitle">
+          Define a schema, set constraints, and generate ready-to-use records for your UI or database tests.
+        </p>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Schema Builder</h2>
+          <div class="row">
+            <label>
+              Records
+              <input id="count" type="number" min="1" value="3" />
+            </label>
+            <button id="add-row" class="ghost">Add Field</button>
+          </div>
+        </div>
+
+        <div class="table" id="schema-table">
+          <div class="table-head">
+            <span>Field name</span>
+            <span>Type</span>
+            <span>Constraints (optional JSON)</span>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="generate" class="primary">Generate JSON</button>
+          <button id="reset" class="ghost">Reset</button>
+        </div>
+      </section>
+
+      <section class="panel output">
+        <div class="panel-header">
+          <h2>Output</h2>
+          <button id="copy" class="ghost">Copy</button>
+        </div>
+        <pre id="output" aria-live="polite">Your data will appear here.</pre>
+      </section>
+
+      <footer class="footer">
+        <span>Types: string, integer, float, boolean, name, email, phone, date, image_url, file_url, uuid, object, array</span>
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

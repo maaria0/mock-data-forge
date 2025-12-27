@@ -1,0 +1,19 @@
+{
+  "name": "mock-data-forge",
+  "version": "1.0.0",
+  "description": "Mock data generator from JSON schema",
+  "main": "src/server.js",
+  "bin": {
+    "mock-data-forge": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node bin/cli.js",
+    "dev": "node src/server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
